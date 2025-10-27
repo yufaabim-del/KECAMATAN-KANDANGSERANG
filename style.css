@@ -1,0 +1,215 @@
+/* === Reset dan Font === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fffdf5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === Header === */
+header {
+  background-color: #2e7d32;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-family: "Georgia", serif;
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+}
+
+/* === Hero Section === */
+.hero {
+  background: url("images/kandangserang.jpg") center/cover no-repeat;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.hero-text h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #ffeb3b;
+  color: #333;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fbc02d;
+}
+
+/* === Tentang === */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#tentang h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+#tentang p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+}
+
+/* === Potensi === */
+#potensi {
+  background-color: #e8f5e9;
+}
+
+#potensi h2 {
+  color: #1b5e20;
+  margin-bottom: 40px;
+}
+
+.potensi-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.potensi-item {
+  background: #fff;
+  border-radius: 15px;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.potensi-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.potensi-item img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.potensi-item h3 {
+  color: #2e7d32;
+  margin: 15px 0 10px;
+}
+
+.potensi-item p {
+  font-size: 16px;
+}
+
+/* === Kontak === */
+#kontak {
+  background-color: #f1f8e9;
+}
+
+#kontak h2 {
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+#kontak p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+#kontak a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#kontak a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+footer {
+  background-color: #2e7d32;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* === Responsif === */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .hero-text h2 {
+    font-size: 28px;
+  }
+
+  .potensi-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .potensi-item {
+    width: 90%;
+  }
+}
